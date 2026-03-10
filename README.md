@@ -1,0 +1,2 @@
+# RAG_LANGCHIAN
+这个项目是一个用langchian搭建的开源项目，主要做的是熟悉embedding，检索等等
