@@ -211,7 +211,7 @@ def dialogue_page(
             tools = list_tools(api)
             tool_names = ["None"] + list(tools)
             if use_agent:
-                use_mcp = st.checkbox("使用MCP", key="use_mcp")
+                use_mcp = False #先设置false跑通流程use_mcp = st.checkbox("使用MCP", key="use_mcp")
                 # selected_tools = sac.checkbox(list(tools), format_func=lambda x: tools[x]["title"], label="选择工具",
                 # check_all=True, key="selected_tools")
                 selected_tools = st.multiselect(
@@ -229,6 +229,8 @@ def dialogue_page(
                 for name, tool in tools.items()
                 if name in selected_tools
             }
+
+            use_mcp = False  # 先设置false跑通流程
 
             if "None" in selected_tools:
                 selected_tools.remove("None")
